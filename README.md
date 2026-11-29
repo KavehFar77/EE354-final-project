@@ -108,7 +108,9 @@ The palette is **5 bits wide (32 slots)**. Slots 1–15 are the original game co
 
 The sprites were drawn in a browser-based **Sprite ROM Editor** made for this project. You paint a 16×16 frame, and it outputs Verilog in the same `12'h{frame,row,col}` address format `sprite_rom.v` uses. Index 0 is transparent and skipped. Work saves automatically in the browser.
 
-![Sprite ROM editor](docs/sprite_editor.png)
+
+<img width="2520" height="1790" alt="image" src="https://github.com/user-attachments/assets/3adcd97f-b294-4653-ab9b-0ee217cda94e" />
+
 
 **Editor features**
 - **Frame selector** (`Frame 0 (0x0)`, `Frame 1 (0x1)` …): the frame number becomes the first hex digit of each address, which is the sprite id.
@@ -122,7 +124,9 @@ The sprites were drawn in a browser-based **Sprite ROM Editor** made for this pr
   - **Copy palette module:** the editor's palette as Verilog.
 - **Import:** paste existing `12'h…: pix = 4'd…;` lines to load them back into the matching frames for editing.
 
-![Verilog output and import](docs/sprite_editor_export.png)
+
+<img width="2572" height="1586" alt="image" src="https://github.com/user-attachments/assets/b5314786-b8e5-4691-8ce3-22ac0e0156b5" />
+
 
 **Workflow**
 1. Choose the **frame** (= sprite id) to draw.
